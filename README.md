@@ -16,6 +16,6 @@ A cozy voxel-style Tetris game inspired by *Avatar: The Last Airbender* (Book 2:
 - **Ghost Piece & Level Scaling:** Landing preview and progressive drop speed per 10 cleared lines.
 - **Persistent Best Score:** High scores saved locally via `localStorage`.
 - **Accessible & Mobile-Ready:** On-screen touch controls, keyboard navigation, and `prefers-reduced-motion` support.
-- **100% Offline:** Works without internet, with synthesized Web Audio sound effects.
+- **100% Offline:** Works without internet, with synthesized Web Audio sound effects-.
 
 Built with seismic sense and love by [NurMogg](https://github.com/Sussy516).
